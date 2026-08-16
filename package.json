@@ -1,0 +1,20 @@
+{
+  "name": "jogo-incremental-js",
+  "version": "0.1.0",
+  "description": "Jogo incremental em HTML, SCSS e TypeScript",
+  "scripts": {
+    "dev": "parcel serve src/index.html",
+    "build": "parcel build src/index.html --dist-dir dist --public-url ./ && cp .nojekyll dist/",
+    "preview": "parcel build src/index.html --dist-dir dist --public-url ./ --no-cache && cp .nojekyll dist/"
+  },
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4",
+    "@types/node": "^26.2.0",
+    "parcel": "^2.16.4",
+    "sass": "^1.102.0",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true
+  }
+}
